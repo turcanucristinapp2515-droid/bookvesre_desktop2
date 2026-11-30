@@ -20,6 +20,7 @@ BOOKVERSE este un prototip al unui magazin online de cărți, realizat în Figma
 
 ## Structura proiectului
 –capturi de ecran și linkul către prototipul Figma.
+
 –cerințele și descrierea proiectului.
 
 ## Instrumente utilizate
