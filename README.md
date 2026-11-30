@@ -25,8 +25,11 @@ BOOKVERSE este un prototip al unui magazin online de cărți, realizat în Figma
 
 ## Instrumente utilizate
 –proiectarea interfeței și realizarea prototipului interactiv.
+
 –organizarea și repartizarea sarcinilor.
+
 –planificarea proiectului.
+
 –documentarea proiectului și simularea colaborării în echipă.
 
 ## Prototipul Figma
